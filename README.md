@@ -7,7 +7,7 @@ Basic presentation track (40 minutes) | Recording duration: 40:24
 ## Authors and contributions
 
 - **Smith Siregar (73738)** — GitHub: [Smith73738](https://github.com/Smith73738). Presented slides 1–13, covering backend fundamentals, HTTP, REST, Spring Boot and Quarkus, and recorded the additional closing explanation.
-- **Omar Tawfik Ibrahim Abdallah Selim (73911)** — GitHub username: [add Omar's actual username]. Presented slides 14–27, covering Micronaut, Javalin, framework comparison, testing, security and conclusions.
+- **Omar Tawfik Ibrahim Abdallah Selim (73911)** — GitHub username: omartawfik73911. Presented slides 14–27, covering Micronaut, Javalin, framework comparison, testing, security and conclusions.
 
 ## Links
 
